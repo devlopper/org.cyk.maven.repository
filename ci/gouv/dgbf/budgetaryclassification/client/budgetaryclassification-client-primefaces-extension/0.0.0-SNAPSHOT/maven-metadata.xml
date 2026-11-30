@@ -3,27 +3,27 @@
   <groupId>ci.gouv.dgbf.budgetaryclassification.client</groupId>
   <artifactId>budgetaryclassification-client-primefaces-extension</artifactId>
   <versioning>
-    <lastUpdated>20261130193738</lastUpdated>
+    <lastUpdated>20261130195025</lastUpdated>
     <snapshot>
-      <timestamp>20261130.193738</timestamp>
-      <buildNumber>31</buildNumber>
+      <timestamp>20261130.195025</timestamp>
+      <buildNumber>32</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
         <extension>jar</extension>
-        <value>0.0.0-20261130.193738-31</value>
-        <updated>20261130193738</updated>
+        <value>0.0.0-20261130.195025-32</value>
+        <updated>20261130195025</updated>
       </snapshotVersion>
       <snapshotVersion>
         <extension>pom</extension>
-        <value>0.0.0-20261130.193738-31</value>
-        <updated>20261130193738</updated>
+        <value>0.0.0-20261130.195025-32</value>
+        <updated>20261130195025</updated>
       </snapshotVersion>
       <snapshotVersion>
         <classifier>sources</classifier>
         <extension>jar</extension>
-        <value>0.0.0-20261130.193738-31</value>
-        <updated>20261130193738</updated>
+        <value>0.0.0-20261130.195025-32</value>
+        <updated>20261130195025</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>

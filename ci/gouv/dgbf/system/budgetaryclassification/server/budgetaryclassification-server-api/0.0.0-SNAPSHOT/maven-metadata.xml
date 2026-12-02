@@ -3,27 +3,27 @@
   <groupId>ci.gouv.dgbf.system.budgetaryclassification.server</groupId>
   <artifactId>budgetaryclassification-server-api</artifactId>
   <versioning>
-    <lastUpdated>20261130194915</lastUpdated>
+    <lastUpdated>20261202203323</lastUpdated>
     <snapshot>
-      <timestamp>20261130.194915</timestamp>
-      <buildNumber>110</buildNumber>
+      <timestamp>20261202.203323</timestamp>
+      <buildNumber>111</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
         <extension>jar</extension>
-        <value>0.0.0-20261130.194915-110</value>
-        <updated>20261130194915</updated>
+        <value>0.0.0-20261202.203323-111</value>
+        <updated>20261202203323</updated>
       </snapshotVersion>
       <snapshotVersion>
         <extension>pom</extension>
-        <value>0.0.0-20261130.194915-110</value>
-        <updated>20261130194915</updated>
+        <value>0.0.0-20261202.203323-111</value>
+        <updated>20261202203323</updated>
       </snapshotVersion>
       <snapshotVersion>
         <classifier>sources</classifier>
         <extension>jar</extension>
-        <value>0.0.0-20261130.194915-110</value>
-        <updated>20261130194915</updated>
+        <value>0.0.0-20261202.203323-111</value>
+        <updated>20261202203323</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>

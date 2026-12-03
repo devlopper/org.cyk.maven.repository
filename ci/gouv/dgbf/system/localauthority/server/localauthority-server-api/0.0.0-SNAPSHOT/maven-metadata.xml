@@ -3,27 +3,27 @@
   <groupId>ci.gouv.dgbf.system.localauthority.server</groupId>
   <artifactId>localauthority-server-api</artifactId>
   <versioning>
-    <lastUpdated>20261203073005</lastUpdated>
+    <lastUpdated>20261203073437</lastUpdated>
     <snapshot>
-      <timestamp>20261203.073005</timestamp>
-      <buildNumber>229</buildNumber>
+      <timestamp>20261203.073437</timestamp>
+      <buildNumber>230</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
         <extension>jar</extension>
-        <value>0.0.0-20261203.073005-229</value>
-        <updated>20261203073005</updated>
+        <value>0.0.0-20261203.073437-230</value>
+        <updated>20261203073437</updated>
       </snapshotVersion>
       <snapshotVersion>
         <extension>pom</extension>
-        <value>0.0.0-20261203.073005-229</value>
-        <updated>20261203073005</updated>
+        <value>0.0.0-20261203.073437-230</value>
+        <updated>20261203073437</updated>
       </snapshotVersion>
       <snapshotVersion>
         <classifier>sources</classifier>
         <extension>jar</extension>
-        <value>0.0.0-20261203.073005-229</value>
-        <updated>20261203073005</updated>
+        <value>0.0.0-20261203.073437-230</value>
+        <updated>20261203073437</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>

@@ -3,16 +3,16 @@
   <groupId>ci.gouv.dgbf.pom</groupId>
   <artifactId>pom-extension-jakarta</artifactId>
   <versioning>
-    <lastUpdated>20261028070627</lastUpdated>
+    <lastUpdated>20261207104214</lastUpdated>
     <snapshot>
-      <timestamp>20261028.070627</timestamp>
-      <buildNumber>41</buildNumber>
+      <timestamp>20261207.104214</timestamp>
+      <buildNumber>42</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
         <extension>pom</extension>
-        <value>1.0.4-20261028.070627-41</value>
-        <updated>20261028070627</updated>
+        <value>1.0.4-20261207.104214-42</value>
+        <updated>20261207104214</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>

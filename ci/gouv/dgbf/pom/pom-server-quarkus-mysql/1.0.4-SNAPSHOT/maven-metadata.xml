@@ -3,16 +3,16 @@
   <groupId>ci.gouv.dgbf.pom</groupId>
   <artifactId>pom-server-quarkus-mysql</artifactId>
   <versioning>
-    <lastUpdated>20261028071232</lastUpdated>
+    <lastUpdated>20261207102644</lastUpdated>
     <snapshot>
-      <timestamp>20261028.071232</timestamp>
-      <buildNumber>38</buildNumber>
+      <timestamp>20261207.102644</timestamp>
+      <buildNumber>39</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
         <extension>pom</extension>
-        <value>1.0.4-20261028.071232-38</value>
-        <updated>20261028071232</updated>
+        <value>1.0.4-20261207.102644-39</value>
+        <updated>20261207102644</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>

@@ -3,21 +3,21 @@
   <groupId>ci.gouv.dgbf.extension.server</groupId>
   <artifactId>server-persistence-extension</artifactId>
   <versioning>
-    <lastUpdated>20261201201321</lastUpdated>
+    <lastUpdated>20261207141728</lastUpdated>
     <snapshot>
-      <timestamp>20261201.201321</timestamp>
-      <buildNumber>150</buildNumber>
+      <timestamp>20261207.141728</timestamp>
+      <buildNumber>151</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
         <extension>jar</extension>
-        <value>1.0.4-20261201.201321-150</value>
-        <updated>20261201201321</updated>
+        <value>1.0.4-20261207.141728-151</value>
+        <updated>20261207141728</updated>
       </snapshotVersion>
       <snapshotVersion>
         <extension>pom</extension>
-        <value>1.0.4-20261201.201321-150</value>
-        <updated>20261201201321</updated>
+        <value>1.0.4-20261207.141728-151</value>
+        <updated>20261207141728</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>

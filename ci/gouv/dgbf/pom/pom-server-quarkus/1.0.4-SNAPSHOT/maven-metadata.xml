@@ -3,16 +3,16 @@
   <groupId>ci.gouv.dgbf.pom</groupId>
   <artifactId>pom-server-quarkus</artifactId>
   <versioning>
-    <lastUpdated>20261028070958</lastUpdated>
+    <lastUpdated>20261207091339</lastUpdated>
     <snapshot>
-      <timestamp>20261028.070958</timestamp>
-      <buildNumber>40</buildNumber>
+      <timestamp>20261207.091339</timestamp>
+      <buildNumber>41</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
         <extension>pom</extension>
-        <value>1.0.4-20261028.070958-40</value>
-        <updated>20261028070958</updated>
+        <value>1.0.4-20261207.091339-41</value>
+        <updated>20261207091339</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>

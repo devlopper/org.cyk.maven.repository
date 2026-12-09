@@ -3,21 +3,21 @@
   <groupId>ci.gouv.dgbf.extension</groupId>
   <artifactId>mime-extension</artifactId>
   <versioning>
-    <lastUpdated>20240814175331</lastUpdated>
+    <lastUpdated>20261209135443</lastUpdated>
     <snapshot>
-      <timestamp>20240814.175331</timestamp>
-      <buildNumber>34</buildNumber>
+      <timestamp>20261209.135443</timestamp>
+      <buildNumber>35</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
         <extension>jar</extension>
-        <value>1.0.4-20240814.175331-34</value>
-        <updated>20240814175331</updated>
+        <value>1.0.4-20261209.135443-35</value>
+        <updated>20261209135443</updated>
       </snapshotVersion>
       <snapshotVersion>
         <extension>pom</extension>
-        <value>1.0.4-20240814.175331-34</value>
-        <updated>20240814175331</updated>
+        <value>1.0.4-20261209.135443-35</value>
+        <updated>20261209135443</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>

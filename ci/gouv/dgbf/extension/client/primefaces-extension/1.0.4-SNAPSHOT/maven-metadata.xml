@@ -3,27 +3,27 @@
   <groupId>ci.gouv.dgbf.extension.client</groupId>
   <artifactId>primefaces-extension</artifactId>
   <versioning>
-    <lastUpdated>20261210082330</lastUpdated>
+    <lastUpdated>20261210085634</lastUpdated>
     <snapshot>
-      <timestamp>20261210.082330</timestamp>
-      <buildNumber>387</buildNumber>
+      <timestamp>20261210.085634</timestamp>
+      <buildNumber>388</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
         <extension>jar</extension>
-        <value>1.0.4-20261210.082330-387</value>
-        <updated>20261210082330</updated>
+        <value>1.0.4-20261210.085634-388</value>
+        <updated>20261210085634</updated>
       </snapshotVersion>
       <snapshotVersion>
         <extension>pom</extension>
-        <value>1.0.4-20261210.082330-387</value>
-        <updated>20261210082330</updated>
+        <value>1.0.4-20261210.085634-388</value>
+        <updated>20261210085634</updated>
       </snapshotVersion>
       <snapshotVersion>
         <classifier>sources</classifier>
         <extension>jar</extension>
-        <value>1.0.4-20261210.082330-387</value>
-        <updated>20261210082330</updated>
+        <value>1.0.4-20261210.085634-388</value>
+        <updated>20261210085634</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata>
+  <groupId>ci.gouv.dgbf.system.datawarehouse.server</groupId>
+  <artifactId>datawarehouse-server-api</artifactId>
+  <versioning>
+    <versions>
+      <version>1.0.4-SNAPSHOT</version>
+    </versions>
+    <lastUpdated>20261210144312</lastUpdated>
+  </versioning>
+</metadata>

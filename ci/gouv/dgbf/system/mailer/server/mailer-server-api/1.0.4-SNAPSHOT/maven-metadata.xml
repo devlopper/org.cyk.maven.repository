@@ -3,27 +3,27 @@
   <groupId>ci.gouv.dgbf.system.mailer.server</groupId>
   <artifactId>mailer-server-api</artifactId>
   <versioning>
-    <lastUpdated>20261211090609</lastUpdated>
+    <lastUpdated>20261211112802</lastUpdated>
     <snapshot>
-      <timestamp>20261211.090609</timestamp>
-      <buildNumber>46</buildNumber>
+      <timestamp>20261211.112802</timestamp>
+      <buildNumber>47</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
         <extension>jar</extension>
-        <value>1.0.4-20261211.090609-46</value>
-        <updated>20261211090609</updated>
+        <value>1.0.4-20261211.112802-47</value>
+        <updated>20261211112802</updated>
       </snapshotVersion>
       <snapshotVersion>
         <extension>pom</extension>
-        <value>1.0.4-20261211.090609-46</value>
-        <updated>20261211090609</updated>
+        <value>1.0.4-20261211.112802-47</value>
+        <updated>20261211112802</updated>
       </snapshotVersion>
       <snapshotVersion>
         <classifier>sources</classifier>
         <extension>jar</extension>
-        <value>1.0.4-20261211.090609-46</value>
-        <updated>20261211090609</updated>
+        <value>1.0.4-20261211.112802-47</value>
+        <updated>20261211112802</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>

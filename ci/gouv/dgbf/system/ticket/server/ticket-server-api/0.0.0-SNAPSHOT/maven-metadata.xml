@@ -3,27 +3,27 @@
   <groupId>ci.gouv.dgbf.system.ticket.server</groupId>
   <artifactId>ticket-server-api</artifactId>
   <versioning>
-    <lastUpdated>20261127070306</lastUpdated>
+    <lastUpdated>20261215091947</lastUpdated>
     <snapshot>
-      <timestamp>20261127.070306</timestamp>
-      <buildNumber>89</buildNumber>
+      <timestamp>20261215.091947</timestamp>
+      <buildNumber>90</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
         <extension>jar</extension>
-        <value>0.0.0-20261127.070306-89</value>
-        <updated>20261127070306</updated>
+        <value>0.0.0-20261215.091947-90</value>
+        <updated>20261215091947</updated>
       </snapshotVersion>
       <snapshotVersion>
         <extension>pom</extension>
-        <value>0.0.0-20261127.070306-89</value>
-        <updated>20261127070306</updated>
+        <value>0.0.0-20261215.091947-90</value>
+        <updated>20261215091947</updated>
       </snapshotVersion>
       <snapshotVersion>
         <classifier>sources</classifier>
         <extension>jar</extension>
-        <value>0.0.0-20261127.070306-89</value>
-        <updated>20261127070306</updated>
+        <value>0.0.0-20261215.091947-90</value>
+        <updated>20261215091947</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>

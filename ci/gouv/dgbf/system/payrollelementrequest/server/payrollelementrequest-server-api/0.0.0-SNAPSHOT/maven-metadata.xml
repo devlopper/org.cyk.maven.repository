@@ -3,27 +3,27 @@
   <groupId>ci.gouv.dgbf.system.payrollelementrequest.server</groupId>
   <artifactId>payrollelementrequest-server-api</artifactId>
   <versioning>
-    <lastUpdated>20261214154757</lastUpdated>
+    <lastUpdated>20261217121108</lastUpdated>
     <snapshot>
-      <timestamp>20261214.154757</timestamp>
-      <buildNumber>29</buildNumber>
+      <timestamp>20261217.121108</timestamp>
+      <buildNumber>30</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
         <extension>jar</extension>
-        <value>0.0.0-20261214.154757-29</value>
-        <updated>20261214154757</updated>
+        <value>0.0.0-20261217.121108-30</value>
+        <updated>20261217121108</updated>
       </snapshotVersion>
       <snapshotVersion>
         <extension>pom</extension>
-        <value>0.0.0-20261214.154757-29</value>
-        <updated>20261214154757</updated>
+        <value>0.0.0-20261217.121108-30</value>
+        <updated>20261217121108</updated>
       </snapshotVersion>
       <snapshotVersion>
         <classifier>sources</classifier>
         <extension>jar</extension>
-        <value>0.0.0-20261214.154757-29</value>
-        <updated>20261214154757</updated>
+        <value>0.0.0-20261217.121108-30</value>
+        <updated>20261217121108</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>

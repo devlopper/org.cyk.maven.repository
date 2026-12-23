@@ -3,21 +3,21 @@
   <groupId>ci.gouv.dgbf.extension</groupId>
   <artifactId>core-extension</artifactId>
   <versioning>
-    <lastUpdated>20261201201817</lastUpdated>
+    <lastUpdated>20261223084018</lastUpdated>
     <snapshot>
-      <timestamp>20261201.201817</timestamp>
-      <buildNumber>356</buildNumber>
+      <timestamp>20261223.084018</timestamp>
+      <buildNumber>357</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
         <extension>jar</extension>
-        <value>1.0.4-20261201.201817-356</value>
-        <updated>20261201201817</updated>
+        <value>1.0.4-20261223.084018-357</value>
+        <updated>20261223084018</updated>
       </snapshotVersion>
       <snapshotVersion>
         <extension>pom</extension>
-        <value>1.0.4-20261201.201817-356</value>
-        <updated>20261201201817</updated>
+        <value>1.0.4-20261223.084018-357</value>
+        <updated>20261223084018</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>

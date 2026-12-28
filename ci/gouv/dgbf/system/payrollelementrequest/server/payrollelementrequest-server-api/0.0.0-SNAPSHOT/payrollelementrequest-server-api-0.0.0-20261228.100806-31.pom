@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+	
+	<modelVersion>4.0.0</modelVersion>
+	
+	<parent>
+		<groupId>ci.gouv.dgbf.pom</groupId>
+		<artifactId>pom-server-api-jakarta</artifactId>
+		<version>1.0.4-SNAPSHOT</version>
+	</parent>
+	
+	<groupId>ci.gouv.dgbf.system.payrollelementrequest.server</groupId>
+	<artifactId>payrollelementrequest-server-api</artifactId>
+	<packaging>jar</packaging>
+	<version>0.0.0-SNAPSHOT</version>
+	
+	<name>API du serveur du module Réclamation des éléments de paie</name>
+
+	<dependencies>
+		<dependency>
+			<groupId>ci.gouv.dgbf.system.payrollelementrequest.server</groupId>
+			<artifactId>payrollelementrequest-server-api-shared</artifactId>
+			<version>0.0.0-SNAPSHOT</version>
+		</dependency>
+
+		<!-- R2bis : propagation du jeton OIDC de l'agent connecte sur les appels des Clients de ce
+		module vers leur propre serveur. Version explicite : ce module (pom-server-api-jakarta)
+		n'importe pas le quarkus-bom, contrairement a server-impl-quarkus et client-quarkus-primefaces,
+		garder cette version alignee sur quarkus.platform.version des deux. -->
+		<dependency>
+			<groupId>io.quarkus</groupId>
+			<artifactId>quarkus-rest-client-oidc-token-propagation</artifactId>
+			<version>3.15.1</version>
+		</dependency>
+
+		<!-- Version alignee sur quarkus-bom 3.15.1 : ce module n'important pas ce bom, une version
+		plus ancienne de ce transitif est sinon resolue (2.2.0), incompatible avec le code appele par
+		la dependance ci-dessus. -->
+		<dependency>
+			<groupId>io.smallrye.common</groupId>
+			<artifactId>smallrye-common-constraint</artifactId>
+			<version>2.6.0</version>
+		</dependency>
+	</dependencies>
+
+	<scm>
+        <url>https://git.dgbf.ci/christian/payrollelementrequest-server-api.git</url>
+        <connection>scm:git:https://git.dgbf.ci/christian/payrollelementrequest-server-api.git</connection>
+        <developerConnection>scm:git:https://git.dgbf.ci/christian/payrollelementrequest-server-api.git</developerConnection>
+        <tag>${project.version}</tag>
+    </scm>
+    
+    <repositories>
+		<repository>
+			<id>dgbf.repository</id>
+			<url>https://github.com/devlopper/org.cyk.maven.repository/raw/main/</url>
+		</repository>
+	</repositories>
+	
+	<pluginRepositories>
+		<pluginRepository>
+			<id>dgbf.repository</id>
+			<url>https://github.com/devlopper/org.cyk.maven.repository/raw/main/</url>
+		</pluginRepository>
+	</pluginRepositories>
+</project>

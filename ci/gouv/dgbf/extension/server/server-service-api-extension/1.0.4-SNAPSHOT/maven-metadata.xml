@@ -3,21 +3,21 @@
   <groupId>ci.gouv.dgbf.extension.server</groupId>
   <artifactId>server-service-api-extension</artifactId>
   <versioning>
-    <lastUpdated>20261228082432</lastUpdated>
+    <lastUpdated>20261229101914</lastUpdated>
     <snapshot>
-      <timestamp>20261228.082432</timestamp>
-      <buildNumber>183</buildNumber>
+      <timestamp>20261229.101914</timestamp>
+      <buildNumber>184</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
         <extension>jar</extension>
-        <value>1.0.4-20261228.082432-183</value>
-        <updated>20261228082432</updated>
+        <value>1.0.4-20261229.101914-184</value>
+        <updated>20261229101914</updated>
       </snapshotVersion>
       <snapshotVersion>
         <extension>pom</extension>
-        <value>1.0.4-20261228.082432-183</value>
-        <updated>20261228082432</updated>
+        <value>1.0.4-20261229.101914-184</value>
+        <updated>20261229101914</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>

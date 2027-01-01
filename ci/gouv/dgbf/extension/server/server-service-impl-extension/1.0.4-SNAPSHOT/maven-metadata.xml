@@ -3,27 +3,27 @@
   <groupId>ci.gouv.dgbf.extension.server</groupId>
   <artifactId>server-service-impl-extension</artifactId>
   <versioning>
-    <lastUpdated>20261229105143</lastUpdated>
+    <lastUpdated>20270101114317</lastUpdated>
     <snapshot>
-      <timestamp>20261229.105143</timestamp>
-      <buildNumber>76</buildNumber>
+      <timestamp>20270101.114317</timestamp>
+      <buildNumber>77</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
         <extension>jar</extension>
-        <value>1.0.4-20261229.105143-76</value>
-        <updated>20261229105143</updated>
+        <value>1.0.4-20270101.114317-77</value>
+        <updated>20270101114317</updated>
       </snapshotVersion>
       <snapshotVersion>
         <extension>pom</extension>
-        <value>1.0.4-20261229.105143-76</value>
-        <updated>20261229105143</updated>
+        <value>1.0.4-20270101.114317-77</value>
+        <updated>20270101114317</updated>
       </snapshotVersion>
       <snapshotVersion>
         <classifier>sources</classifier>
         <extension>jar</extension>
-        <value>1.0.4-20261229.105143-76</value>
-        <updated>20261229105143</updated>
+        <value>1.0.4-20270101.114317-77</value>
+        <updated>20270101114317</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>
